@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NÉLUMA Cafe — Where Calm Blooms in Every Cup</title>
+  <meta name="description" content="NÉLUMA Cafe: speciality coffee, Liyue-inspired plates and sweets, and quiet moments in a lotus-pond setting.">
+  <!-- IMAGE GUIDE
+    logo with name hor.png  - lotus + NÉLUMA logo (header)
+    plain-lotus logo.png    - small lotus logo above Mission / Vision / Values
+    cafe-word.png           - brush "Café" word, faint watermark in hero
+    cup-bg.png              - latte art cup (Our Story)
+    videos/vid1.mp4         - hero background (lotus pond painting)
+    videos/story-bg.mp4     - Our Story background (misty mountains)
+    images/stickers/*.webp  - sticker graphics cut from your sticker sheets
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="nav-bar" id="top">
+    <a class="logo" href="#home" aria-label="NÉLUMA Cafe home">
+      <img src="images/logo%20with%20name%20hor.png" alt="NÉLUMA Cafe">
+    </a>
+
+    <div class="nav-right" id="nav-panel">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#our-story">Our Story</a></li>
+        <li><a href="#purpose">Why We Bloom</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <a href="#find-us" class="find-us-btn">Find Us</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section class="screen hero" id="home">
+      <video class="bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="videos/vid1.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-hero"></div>
+      <img class="cafe-word" src="images/cafe-word.png" alt="" aria-hidden="true">
+
+      <div class="hero-content">
+        <p class="eyebrow">Specialty coffee &middot; Lotus-inspired plates</p>
+        <h1>Where Calm Blooms<br>in Every Cup</h1>
+        <p class="lede">Speciality coffee, soulful pastries, and quiet moments under the open sky.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn">View Menu</a>
+          <a href="#our-story" class="btn btn-outline-light">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR STORY ============ -->
+    <section class="screen our-story" id="our-story">
+      <video class="bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+        <source src="videos/story-bg.mp4" type="video/mp4">
+      </video>
+      <div class="veil veil-story"></div>
+
+      <a href="#purpose" class="mission-btn">Vision &amp; Mission</a>
+
+      <div class="story-layout">
+        <div class="story-text card-glass">
+          <h2 class="anton-title">The Art of Blooming</h2>
+          <h3>What Makes Us Special?</h3>
+          <p>Every great day deserves a good cup of coffee and a place to enjoy it.</p>
+          <p>Welcome to NÉLUMA Café, a cozy little space inspired by the beauty of the lotus flower. Built around the idea of comfort, connection, and creativity, NÉLUMA brings together good coffee, delightful treats, and a relaxing atmosphere where everyone is welcome.</p>
+          <p>From your morning coffee to your afternoon cravings, we want every visit to be something worth looking forward to. Whether you're catching up with friends, working on your next big idea, enjoying a quiet moment alone, or simply looking for a place to unwind, there's always a seat waiting for you here.</p>
+          <p>Inspired by the lotus, our café represents growth, beauty, and finding joy in life's simplest moments. We believe that coffee is more than just a drink — it's part of conversations, memories, and little breaks that make an ordinary day special.</p>
+          <p class="closing">At NÉLUMA, we serve more than coffee. We serve moments worth staying for.<br><em>Come for the coffee, stay for the feeling.</em></p>
+        </div>
+
+        <div class="story-image">
+          <img src="images/cup-bg.png" alt="Cup of coffee with heart-shaped latte art">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR PURPOSE: WHY WE BLOOM ============ -->
+    <section class="screen purpose" id="purpose">
+      <div class="bloom-bg">
+        <img src="images/bloom-bg.png" alt="pixel lotus">
+      </div>
+
+      <div class="section-head">
+        <p class="section-label">Our Purpose</p>
+        <h2 class="script">Why We Bloom</h2>
+      </div>
+
+      <div class="purpose-cards">
+        <article class="mission card-glass">
+          <img src="images/plain-lotus%20logo.png" alt="Lotus logo" width="70" height="47">
+          <h3>Mission</h3>
+          <p>To serve quality coffee and delightful food while creating a welcoming space where people can connect, relax, and enjoy meaningful moments.</p>
+        </article>
+
+        <article class="vision card-glass">
+          <img src="images/plain-lotus%20logo.png" alt="Lotus logo" width="70" height="47">
+          <h3>Vision</h3>
+          <p>To become a café known not only for its coffee but also for its comforting atmosphere, thoughtful service, and memorable customer experiences.</p>
+        </article>
+
+        <article class="values card-glass">
+          <img src="images/plain-lotus%20logo.png" alt="Lotus logo" width="70" height="47">
+          <h3>Brand Values</h3>
+          <ul>
+            <li>Comfort</li>
+            <li>Quality</li>
+            <li>Connection</li>
+            <li>Creativity</li>
+            <li>Growth</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="screen menu" id="menu">
+
+      <div class="section-head">
+        <h2 class="script">Our Menu</h2>
+        <p class="section-sub">Pick a category, use the side buttons to browse, or select Show All.</p>
+      </div>
+
+      <div class="menu-app">
+        <input class="pick" type="radio" name="screen" id="go-home" checked>
+        <input class="pick" type="radio" name="screen" id="go-snacks">
+        <input class="pick" type="radio" name="screen" id="go-appetizers">
+        <input class="pick" type="radio" name="screen" id="go-meals">
+        <input class="pick" type="radio" name="screen" id="go-soups">
+        <input class="pick" type="radio" name="screen" id="go-desserts">
+        <input class="pick" type="radio" name="screen" id="go-drinks">
+        <input class="pick" type="radio" name="screen" id="go-all">
+        <div class="shelf pixel-board">
+          <img class="board-art" src="images/menu/menu-board.webp" alt="Illustrated lotus café menu with wooden shelves and lanterns">
+          <label class="board-choice choice-snacks" for="go-snacks" title="Snacks — 11 items"><span>Snacks — 11 items</span></label>
+          <label class="board-choice choice-appetizers" for="go-appetizers" title="Appetizers — 5 items"><span>Appetizers — 5 items</span></label>
+          <label class="board-choice choice-meals" for="go-meals" title="Meals — 37 items"><span>Meals — 37 items</span></label>
+          <label class="board-choice choice-soups" for="go-soups" title="Soups — 4 items"><span>Soups — 4 items</span></label>
+          <label class="board-choice choice-desserts" for="go-desserts" title="Desserts — 5 items"><span>Desserts — 5 items</span></label>
+          <label class="board-choice choice-drinks" for="go-drinks" title="Drinks — 7 items"><span>Drinks — 7 items</span></label>
+          <label class="board-choice choice-all" for="go-all" title="Show All — 69 items"><span>Show All — 69 items</span></label>
+        </div>
+        <div class="cat-page page-snacks">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Snacks</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-1" checked>
+            <label class="arrow prev" for="snacks-11" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Chili-Mince_Cornbread_Buns.webp" alt="Chili-Mince Cornbread Buns">
+            <label class="arrow next" for="snacks-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Chili-Mince Cornbread Buns</h4><p>Steamed cornbread buns filled with spicy minced meat.</p><span class="count">1 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-2">
+            <label class="arrow prev" for="snacks-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Crispy_Spring_Rolls.webp" alt="Crispy Spring Rolls">
+            <label class="arrow next" for="snacks-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Crispy Spring Rolls</h4><p>Golden fried rolls with a crisp wrapper and savory filling.</p><span class="count">2 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-3">
+            <label class="arrow prev" for="snacks-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Crystal_Shrimp.webp" alt="Crystal Shrimp">
+            <label class="arrow next" for="snacks-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Crystal Shrimp</h4><p>Translucent dumplings filled with shrimp.</p><span class="count">3 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-4">
+            <label class="arrow prev" for="snacks-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Fine_Tea_Full_Moon.webp" alt="Fine Tea Full Moon">
+            <label class="arrow next" for="snacks-5" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fine Tea Full Moon</h4><p>A delicate tea-inspired pastry with a festive moon motif.</p><span class="count">4 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-5">
+            <label class="arrow prev" for="snacks-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Fried_Radish_Balls.webp" alt="Fried Radish Balls">
+            <label class="arrow next" for="snacks-6" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fried Radish Balls</h4><p>Crispy fried balls made with shredded radish.</p><span class="count">5 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-6">
+            <label class="arrow prev" for="snacks-5" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Fullmoon_Egg.webp" alt="Fullmoon Egg">
+            <label class="arrow next" for="snacks-7" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fullmoon Egg</h4><p>Steamed egg and shrimp dumplings with a delicate filling.</p><span class="count">6 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-7">
+            <label class="arrow prev" for="snacks-6" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Grilled_Tiger_Fish.webp" alt="Grilled Tiger Fish">
+            <label class="arrow next" for="snacks-8" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Grilled Tiger Fish</h4><p>Fresh fish grilled on a skewer until fragrant.</p><span class="count">7 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-8">
+            <label class="arrow prev" for="snacks-7" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Jadevein_Tea_Eggs.webp" alt="Jadevein Tea Eggs">
+            <label class="arrow next" for="snacks-9" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jadevein Tea Eggs</h4><p>Eggs infused with fragrant tea and seasonings.</p><span class="count">8 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-9">
+            <label class="arrow prev" for="snacks-8" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Jueyun_Guoba.webp" alt="Jueyun Guoba">
+            <label class="arrow next" for="snacks-10" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jueyun Guoba</h4><p>Crispy rice crackers seasoned with Jueyun chili.</p><span class="count">9 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-10">
+            <label class="arrow prev" for="snacks-9" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Lotus_Flower_Crisp.webp" alt="Lotus Flower Crisp">
+            <label class="arrow next" for="snacks-11" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Lotus Flower Crisp</h4><p>Flaky pastry shaped like a blooming lotus flower.</p><span class="count">10 / 11</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="snacks" id="snacks-11">
+            <label class="arrow prev" for="snacks-10" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Snacks/Item_Mora_Meat.webp" alt="Mora Meat">
+            <label class="arrow next" for="snacks-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Mora Meat</h4><p>A golden flatbread stuffed with savory minced meat.</p><span class="count">11 / 11</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-appetizers">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Appetizers</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="appetizers" id="appetizers-1" checked>
+            <label class="arrow prev" for="appetizers-5" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Appetizers/Item_Minty_Meat_Rolls.webp" alt="Minty Meat Rolls">
+            <label class="arrow next" for="appetizers-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Minty Meat Rolls</h4><p>Tender meat rolls paired with refreshing mint.</p><span class="count">1 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="appetizers" id="appetizers-2">
+            <label class="arrow prev" for="appetizers-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Appetizers/Item_Mint_Salad.webp" alt="Mint Salad">
+            <label class="arrow next" for="appetizers-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Mint Salad</h4><p>A refreshing salad of mint and spicy seasonings.</p><span class="count">2 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="appetizers" id="appetizers-3">
+            <label class="arrow prev" for="appetizers-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Appetizers/Item_Qingce_Stir_Fry.webp" alt="Qingce Stir Fry">
+            <label class="arrow next" for="appetizers-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Qingce Stir Fry</h4><p>A colorful stir-fry of vegetables and mushrooms.</p><span class="count">3 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="appetizers" id="appetizers-4">
+            <label class="arrow prev" for="appetizers-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Appetizers/Item_Rice_Buns.webp" alt="Rice Buns">
+            <label class="arrow next" for="appetizers-5" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Rice Buns</h4><p>Soft, fluffy steamed buns made with rice flour.</p><span class="count">4 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="appetizers" id="appetizers-5">
+            <label class="arrow prev" for="appetizers-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Appetizers/Item_Stone_Harbor_Delicacies.webp" alt="Stone Harbor Delicacies">
+            <label class="arrow next" for="appetizers-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Stone Harbor Delicacies</h4><p>A savory dish of vegetables and other delicacies tossed together.</p><span class="count">5 / 5</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-meals">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Meals</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-1" checked>
+            <label class="arrow prev" for="meals-37" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Adeptus_Temptation.webp" alt="Adeptus&#x27; Temptation">
+            <label class="arrow next" for="meals-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Adeptus&#x27; Temptation</h4><p>A luxurious soup of seafood, meat and mushrooms.</p><span class="count">1 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-2">
+            <label class="arrow prev" for="meals-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Bountiful_Year.webp" alt="Bountiful Year">
+            <label class="arrow next" for="meals-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Bountiful Year</h4><p>A festive assortment of seafood and vegetables.</p><span class="count">2 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-3">
+            <label class="arrow prev" for="meals-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Braised_Meat.webp" alt="Braised Meat">
+            <label class="arrow next" for="meals-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Braised Meat</h4><p>Tender meat slowly braised in a rich sauce.</p><span class="count">3 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-4">
+            <label class="arrow prev" for="meals-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Braised_Meatball.webp" alt="Braised Meatball">
+            <label class="arrow next" for="meals-5" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Braised Meatball</h4><p>A large savory meatball simmered in a flavorful sauce.</p><span class="count">4 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-5">
+            <label class="arrow prev" for="meals-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Chicken_Tofu_Pudding.webp" alt="Chicken Tofu Pudding">
+            <label class="arrow next" for="meals-6" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Chicken Tofu Pudding</h4><p>Silky chicken pudding with a delicate tofu-like texture.</p><span class="count">5 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-6">
+            <label class="arrow prev" for="meals-5" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Come_and_Get_It.webp" alt="Come and Get It">
+            <label class="arrow next" for="meals-7" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Come and Get It</h4><p>A hearty assortment of meat and vegetables in a savory sauce.</p><span class="count">6 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-7">
+            <label class="arrow prev" for="meals-6" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Crab_Roe_Tofu.webp" alt="Crab Roe Tofu">
+            <label class="arrow next" for="meals-8" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Crab Roe Tofu</h4><p>Soft tofu paired with rich crab roe.</p><span class="count">7 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-8">
+            <label class="arrow prev" for="meals-7" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Cured_Pork_Dry_Hotpot.webp" alt="Cured Pork Dry Hotpot">
+            <label class="arrow next" for="meals-9" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Cured Pork Dry Hotpot</h4><p>Cured pork and vegetables cooked in a fragrant dry hotpot.</p><span class="count">8 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-9">
+            <label class="arrow prev" for="meals-8" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Deep-Fried_Doublecrisp.webp" alt="Deep-Fried Doublecrisp">
+            <label class="arrow next" for="meals-10" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Deep-Fried Doublecrisp</h4><p>A crisp, golden fried dish with two contrasting textures.</p><span class="count">9 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-10">
+            <label class="arrow prev" for="meals-9" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Dragon_Beard_Noodles.webp" alt="Dragon Beard Noodles">
+            <label class="arrow next" for="meals-11" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Dragon Beard Noodles</h4><p>Fine noodles served with a savory topping.</p><span class="count">10 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-11">
+            <label class="arrow prev" for="meals-10" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Drunken_Plums_in_Snow.webp" alt="Drunken Plums in Snow">
+            <label class="arrow next" for="meals-12" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Drunken Plums in Snow</h4><p>A plum-inspired dish with a delicate snowy presentation.</p><span class="count">11 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-12">
+            <label class="arrow prev" for="meals-11" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Eight-Treasure_Duck.webp" alt="Eight-Treasure Duck">
+            <label class="arrow next" for="meals-13" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Eight-Treasure Duck</h4><p>Duck prepared with a rich assortment of fillings.</p><span class="count">12 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-13">
+            <label class="arrow prev" for="meals-12" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Golden-Tempered_Jade.webp" alt="Golden-Tempered Jade">
+            <label class="arrow next" for="meals-14" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Golden-Tempered Jade</h4><p>An elegantly presented dish with golden and jade-green accents.</p><span class="count">13 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-14">
+            <label class="arrow prev" for="meals-13" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Golden_Crab.webp" alt="Golden Crab">
+            <label class="arrow next" for="meals-15" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Golden Crab</h4><p>Crab cooked with a rich, fragrant golden coating.</p><span class="count">14 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-15">
+            <label class="arrow prev" for="meals-14" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Golden_Shrimp_Balls.webp" alt="Golden Shrimp Balls">
+            <label class="arrow next" for="meals-16" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Golden Shrimp Balls</h4><p>Crispy golden balls filled with shrimp.</p><span class="count">15 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-16">
+            <label class="arrow prev" for="meals-15" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Guhua_Fish_Lamb_Soup.webp" alt="Guhua Fish Lamb Soup">
+            <label class="arrow next" for="meals-17" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Guhua Fish Lamb Soup</h4><p>A hearty soup combining fish and lamb.</p><span class="count">16 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-17">
+            <label class="arrow prev" for="meals-16" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Honey_Char_Siu.webp" alt="Honey Char Siu">
+            <label class="arrow next" for="meals-18" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Honey Char Siu</h4><p>Roasted pork glazed with sweet honey.</p><span class="count">17 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-18">
+            <label class="arrow prev" for="meals-17" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Humbly_Enough.webp" alt="Humbly Enough">
+            <label class="arrow next" for="meals-19" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Humbly Enough</h4><p>A comforting, carefully prepared homestyle dish.</p><span class="count">18 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-19">
+            <label class="arrow prev" for="meals-18" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Jade_Parcels.webp" alt="Jade Parcels">
+            <label class="arrow next" for="meals-20" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jade Parcels</h4><p>Delicate vegetable parcels with a savory filling.</p><span class="count">19 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-20">
+            <label class="arrow prev" for="meals-19" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Jueyun_Chili_Chicken.webp" alt="Jueyun Chili Chicken">
+            <label class="arrow next" for="meals-21" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jueyun Chili Chicken</h4><p>Chicken seasoned with fragrant Jueyun chili.</p><span class="count">20 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-21">
+            <label class="arrow prev" for="meals-20" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Matsutake_Meat_Rolls.webp" alt="Matsutake Meat Rolls">
+            <label class="arrow next" for="meals-22" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Matsutake Meat Rolls</h4><p>Juicy meat wrapped around fragrant matsutake mushrooms.</p><span class="count">21 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-22">
+            <label class="arrow prev" for="meals-21" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Noodles_with_Mountain_Delicacies.webp" alt="Noodles with Mountain Delicacies">
+            <label class="arrow next" for="meals-23" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Noodles with Mountain Delicacies</h4><p>Noodles topped with mushrooms and mountain vegetables.</p><span class="count">22 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-23">
+            <label class="arrow prev" for="meals-22" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Oncidium_Tofu.webp" alt="Oncidium Tofu">
+            <label class="arrow next" for="meals-24" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Oncidium Tofu</h4><p>Delicately arranged tofu with a flower-like presentation.</p><span class="count">23 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-24">
+            <label class="arrow prev" for="meals-23" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Right_at_Home.webp" alt="Right at Home">
+            <label class="arrow next" for="meals-25" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Right at Home</h4><p>A comforting homestyle dish with a warm, savory flavor.</p><span class="count">24 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-25">
+            <label class="arrow prev" for="meals-24" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Squirrel_Fish.webp" alt="Squirrel Fish">
+            <label class="arrow next" for="meals-26" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Squirrel Fish</h4><p>Crisp fish served with a sweet and tangy sauce.</p><span class="count">25 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-26">
+            <label class="arrow prev" for="meals-25" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Stir-Fried_Filet.webp" alt="Stir-Fried Filet">
+            <label class="arrow next" for="meals-27" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Stir-Fried Filet</h4><p>Thin slices of meat quickly stir-fried with seasonings.</p><span class="count">26 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-27">
+            <label class="arrow prev" for="meals-26" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Stir-Fried_Fish_Noodles.webp" alt="Stir-Fried Fish Noodles">
+            <label class="arrow next" for="meals-28" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Stir-Fried Fish Noodles</h4><p>Rice noodles stir-fried with fish and savory seasonings.</p><span class="count">27 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-28">
+            <label class="arrow prev" for="meals-27" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Stir-Fried_Shrimp.webp" alt="Stir-Fried Shrimp">
+            <label class="arrow next" for="meals-29" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Stir-Fried Shrimp</h4><p>Tender shrimp quickly stir-fried until fragrant.</p><span class="count">28 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-29">
+            <label class="arrow prev" for="meals-28" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Stuffed_Tofu_with_Minced_Meat.webp" alt="Stuffed Tofu with Minced Meat">
+            <label class="arrow next" for="meals-30" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Stuffed Tofu with Minced Meat</h4><p>Soft tofu stuffed with seasoned minced meat.</p><span class="count">29 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-30">
+            <label class="arrow prev" for="meals-29" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Tea-Smoked_Squab.webp" alt="Tea-Smoked Squab">
+            <label class="arrow next" for="meals-31" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Tea-Smoked Squab</h4><p>Tender squab infused with fragrant tea smoke.</p><span class="count">30 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-31">
+            <label class="arrow prev" for="meals-30" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_The_Palace_Jewels.webp" alt="The Palace Jewels">
+            <label class="arrow next" for="meals-32" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>The Palace Jewels</h4><p>An elegantly arranged dish inspired by palace cuisine.</p><span class="count">31 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-32">
+            <label class="arrow prev" for="meals-31" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Tianshu_Meat.webp" alt="Tianshu Meat">
+            <label class="arrow next" for="meals-33" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Tianshu Meat</h4><p>Rich, tender pork braised with fragrant seasonings.</p><span class="count">32 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-33">
+            <label class="arrow prev" for="meals-32" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Trembling_Strings_and_Rushing_Reeds.webp" alt="Trembling Strings and Rushing Reeds">
+            <label class="arrow next" for="meals-34" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Trembling Strings and Rushing Reeds</h4><p>A finely presented dish with delicate, intricate textures.</p><span class="count">33 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-34">
+            <label class="arrow prev" for="meals-33" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Triple-Layered_Consomme.webp" alt="Triple-Layered Consommé">
+            <label class="arrow next" for="meals-35" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Triple-Layered Consommé</h4><p>A clear, rich broth with carefully layered ingredients.</p><span class="count">34 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-35">
+            <label class="arrow prev" for="meals-34" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Universal_Peace.webp" alt="Universal Peace">
+            <label class="arrow next" for="meals-36" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Universal Peace</h4><p>Colorful rice topped with sweet fruit and nuts.</p><span class="count">35 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-36">
+            <label class="arrow prev" for="meals-35" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Vegetarian_Abalone.webp" alt="Vegetarian Abalone">
+            <label class="arrow next" for="meals-37" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Vegetarian Abalone</h4><p>Mushrooms prepared to resemble tender abalone.</p><span class="count">36 / 37</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="meals" id="meals-37">
+            <label class="arrow prev" for="meals-36" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Meals/Item_Zhongyuan_Chop_Suey.webp" alt="Zhongyuan Chop Suey">
+            <label class="arrow next" for="meals-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Zhongyuan Chop Suey</h4><p>A savory assortment of seasoned meat and other ingredients.</p><span class="count">37 / 37</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-soups">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Soups</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="soups" id="soups-1" checked>
+            <label class="arrow prev" for="soups-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Soups/Item_Bamboo_Shoot_Soup.webp" alt="Bamboo Shoot Soup">
+            <label class="arrow next" for="soups-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Bamboo Shoot Soup</h4><p>A comforting broth with bamboo shoots and tender meat.</p><span class="count">1 / 4</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="soups" id="soups-2">
+            <label class="arrow prev" for="soups-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Soups/Item_Black-Back_Perch_Stew.webp" alt="Black-Back Perch Stew">
+            <label class="arrow next" for="soups-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Black-Back Perch Stew</h4><p>Fish simmered in a spicy, flavorful broth.</p><span class="count">2 / 4</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="soups" id="soups-3">
+            <label class="arrow prev" for="soups-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Soups/Item_Jewelry_Soup.webp" alt="Jewelry Soup">
+            <label class="arrow next" for="soups-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jewelry Soup</h4><p>A light soup with tofu and colorful vegetables.</p><span class="count">3 / 4</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="soups" id="soups-4">
+            <label class="arrow prev" for="soups-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Soups/Item_Lotus_Seed_and_Bird_Egg_Soup.webp" alt="Lotus Seed and Bird Egg Soup">
+            <label class="arrow next" for="soups-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Lotus Seed and Bird Egg Soup</h4><p>A gentle soup with lotus seeds and bird egg.</p><span class="count">4 / 4</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-desserts">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Desserts</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="desserts" id="desserts-1" checked>
+            <label class="arrow prev" for="desserts-5" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Desserts/Item_Almond_Tofu.webp" alt="Almond Tofu">
+            <label class="arrow next" for="desserts-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Almond Tofu</h4><p>Silky almond-flavored pudding with a delicate sweetness.</p><span class="count">1 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="desserts" id="desserts-2">
+            <label class="arrow prev" for="desserts-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Desserts/Item_Jade_Fruit_Soup.webp" alt="Jade Fruit Soup">
+            <label class="arrow next" for="desserts-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Jade Fruit Soup</h4><p>A refreshing sweet soup featuring fruit.</p><span class="count">2 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="desserts" id="desserts-3">
+            <label class="arrow prev" for="desserts-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Desserts/Item_Lucky_Snow_Delight.webp" alt="Lucky Snow Delight">
+            <label class="arrow next" for="desserts-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Lucky Snow Delight</h4><p>A delicate snow-inspired sweet treat.</p><span class="count">3 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="desserts" id="desserts-4">
+            <label class="arrow prev" for="desserts-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Desserts/Item_Qingxin_Flower_Cake.webp" alt="Qingxin Flower Cake">
+            <label class="arrow next" for="desserts-5" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Qingxin Flower Cake</h4><p>A fragrant cake inspired by Qingxin flowers.</p><span class="count">4 / 5</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="desserts" id="desserts-5">
+            <label class="arrow prev" for="desserts-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Desserts/Item_Rice_Pudding.webp" alt="Rice Pudding">
+            <label class="arrow next" for="desserts-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Rice Pudding</h4><p>Soft, sweet rice pudding with a comforting texture.</p><span class="count">5 / 5</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-drinks">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">Drinks</h3>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-1" checked>
+            <label class="arrow prev" for="drinks-7" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Chenyu_Brew.webp" alt="Chenyu Brew">
+            <label class="arrow next" for="drinks-2" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Chenyu Brew</h4><p>A fragrant brew inspired by the tea traditions of Chenyu Vale.</p><span class="count">1 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-2">
+            <label class="arrow prev" for="drinks-1" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Fruits_of_the_Festival.webp" alt="Fruits of the Festival">
+            <label class="arrow next" for="drinks-3" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fruits of the Festival</h4><p>A festive fruit drink with a refreshing sweetness.</p><span class="count">2 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-3">
+            <label class="arrow prev" for="drinks-2" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Fruity_Duet.webp" alt="Fruity Duet">
+            <label class="arrow next" for="drinks-4" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fruity Duet</h4><p>A refreshing blend of two fruity flavors.</p><span class="count">3 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-4">
+            <label class="arrow prev" for="drinks-3" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Fruity_Smoothie.webp" alt="Fruity Smoothie">
+            <label class="arrow next" for="drinks-5" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Fruity Smoothie</h4><p>A smooth, chilled blend of fruit.</p><span class="count">4 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-5">
+            <label class="arrow prev" for="drinks-4" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Minty_Fruit_Tea.webp" alt="Minty Fruit Tea">
+            <label class="arrow next" for="drinks-6" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Minty Fruit Tea</h4><p>A refreshing fruit tea accented with mint.</p><span class="count">5 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-6">
+            <label class="arrow prev" for="drinks-5" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Pops_Teas.webp" alt="Pop&#x27;s Teas">
+            <label class="arrow next" for="drinks-7" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Pop&#x27;s Teas</h4><p>A comforting tea drink inspired by traditional tea blends.</p><span class="count">6 / 7</span></div>
+          </div>
+          <div class="slide">
+            <input class="pick" type="radio" name="drinks" id="drinks-7">
+            <label class="arrow prev" for="drinks-6" aria-label="Previous dish">&#10094; Prev</label>
+            <img class="art" src="images/menu/Drinks/Item_Sunset_Berry_Tea.webp" alt="Sunset Berry Tea">
+            <label class="arrow next" for="drinks-1" aria-label="Next dish">Next &#10095;</label>
+            <div class="info"><h4>Sunset Berry Tea</h4><p>A sweet and tangy tea with berry flavors.</p><span class="count">7 / 7</span></div>
+          </div>
+        </div>
+        <div class="cat-page page-all">
+          <label class="back" for="go-home">&lsaquo; Back</label>
+          <h3 class="cat-title">All Menu Items</h3>
+          <h4 class="all-heading">Snacks</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Chili-Mince_Cornbread_Buns.webp" alt="Chili-Mince Cornbread Buns"><h4>Chili-Mince Cornbread Buns</h4><p>Steamed cornbread buns filled with spicy minced meat.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Crispy_Spring_Rolls.webp" alt="Crispy Spring Rolls"><h4>Crispy Spring Rolls</h4><p>Golden fried rolls with a crisp wrapper and savory filling.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Crystal_Shrimp.webp" alt="Crystal Shrimp"><h4>Crystal Shrimp</h4><p>Translucent dumplings filled with shrimp.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Fine_Tea_Full_Moon.webp" alt="Fine Tea Full Moon"><h4>Fine Tea Full Moon</h4><p>A delicate tea-inspired pastry with a festive moon motif.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Fried_Radish_Balls.webp" alt="Fried Radish Balls"><h4>Fried Radish Balls</h4><p>Crispy fried balls made with shredded radish.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Fullmoon_Egg.webp" alt="Fullmoon Egg"><h4>Fullmoon Egg</h4><p>Steamed egg and shrimp dumplings with a delicate filling.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Grilled_Tiger_Fish.webp" alt="Grilled Tiger Fish"><h4>Grilled Tiger Fish</h4><p>Fresh fish grilled on a skewer until fragrant.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Jadevein_Tea_Eggs.webp" alt="Jadevein Tea Eggs"><h4>Jadevein Tea Eggs</h4><p>Eggs infused with fragrant tea and seasonings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Jueyun_Guoba.webp" alt="Jueyun Guoba"><h4>Jueyun Guoba</h4><p>Crispy rice crackers seasoned with Jueyun chili.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Lotus_Flower_Crisp.webp" alt="Lotus Flower Crisp"><h4>Lotus Flower Crisp</h4><p>Flaky pastry shaped like a blooming lotus flower.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Snacks/Item_Mora_Meat.webp" alt="Mora Meat"><h4>Mora Meat</h4><p>A golden flatbread stuffed with savory minced meat.</p></article>
+          </div>
+          <h4 class="all-heading">Appetizers</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Appetizers/Item_Minty_Meat_Rolls.webp" alt="Minty Meat Rolls"><h4>Minty Meat Rolls</h4><p>Tender meat rolls paired with refreshing mint.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Appetizers/Item_Mint_Salad.webp" alt="Mint Salad"><h4>Mint Salad</h4><p>A refreshing salad of mint and spicy seasonings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Appetizers/Item_Qingce_Stir_Fry.webp" alt="Qingce Stir Fry"><h4>Qingce Stir Fry</h4><p>A colorful stir-fry of vegetables and mushrooms.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Appetizers/Item_Rice_Buns.webp" alt="Rice Buns"><h4>Rice Buns</h4><p>Soft, fluffy steamed buns made with rice flour.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Appetizers/Item_Stone_Harbor_Delicacies.webp" alt="Stone Harbor Delicacies"><h4>Stone Harbor Delicacies</h4><p>A savory dish of vegetables and other delicacies tossed together.</p></article>
+          </div>
+          <h4 class="all-heading">Meals</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Adeptus_Temptation.webp" alt="Adeptus&#x27; Temptation"><h4>Adeptus&#x27; Temptation</h4><p>A luxurious soup of seafood, meat and mushrooms.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Bountiful_Year.webp" alt="Bountiful Year"><h4>Bountiful Year</h4><p>A festive assortment of seafood and vegetables.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Braised_Meat.webp" alt="Braised Meat"><h4>Braised Meat</h4><p>Tender meat slowly braised in a rich sauce.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Braised_Meatball.webp" alt="Braised Meatball"><h4>Braised Meatball</h4><p>A large savory meatball simmered in a flavorful sauce.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Chicken_Tofu_Pudding.webp" alt="Chicken Tofu Pudding"><h4>Chicken Tofu Pudding</h4><p>Silky chicken pudding with a delicate tofu-like texture.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Come_and_Get_It.webp" alt="Come and Get It"><h4>Come and Get It</h4><p>A hearty assortment of meat and vegetables in a savory sauce.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Crab_Roe_Tofu.webp" alt="Crab Roe Tofu"><h4>Crab Roe Tofu</h4><p>Soft tofu paired with rich crab roe.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Cured_Pork_Dry_Hotpot.webp" alt="Cured Pork Dry Hotpot"><h4>Cured Pork Dry Hotpot</h4><p>Cured pork and vegetables cooked in a fragrant dry hotpot.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Deep-Fried_Doublecrisp.webp" alt="Deep-Fried Doublecrisp"><h4>Deep-Fried Doublecrisp</h4><p>A crisp, golden fried dish with two contrasting textures.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Dragon_Beard_Noodles.webp" alt="Dragon Beard Noodles"><h4>Dragon Beard Noodles</h4><p>Fine noodles served with a savory topping.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Drunken_Plums_in_Snow.webp" alt="Drunken Plums in Snow"><h4>Drunken Plums in Snow</h4><p>A plum-inspired dish with a delicate snowy presentation.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Eight-Treasure_Duck.webp" alt="Eight-Treasure Duck"><h4>Eight-Treasure Duck</h4><p>Duck prepared with a rich assortment of fillings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Golden-Tempered_Jade.webp" alt="Golden-Tempered Jade"><h4>Golden-Tempered Jade</h4><p>An elegantly presented dish with golden and jade-green accents.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Golden_Crab.webp" alt="Golden Crab"><h4>Golden Crab</h4><p>Crab cooked with a rich, fragrant golden coating.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Golden_Shrimp_Balls.webp" alt="Golden Shrimp Balls"><h4>Golden Shrimp Balls</h4><p>Crispy golden balls filled with shrimp.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Guhua_Fish_Lamb_Soup.webp" alt="Guhua Fish Lamb Soup"><h4>Guhua Fish Lamb Soup</h4><p>A hearty soup combining fish and lamb.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Honey_Char_Siu.webp" alt="Honey Char Siu"><h4>Honey Char Siu</h4><p>Roasted pork glazed with sweet honey.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Humbly_Enough.webp" alt="Humbly Enough"><h4>Humbly Enough</h4><p>A comforting, carefully prepared homestyle dish.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Jade_Parcels.webp" alt="Jade Parcels"><h4>Jade Parcels</h4><p>Delicate vegetable parcels with a savory filling.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Jueyun_Chili_Chicken.webp" alt="Jueyun Chili Chicken"><h4>Jueyun Chili Chicken</h4><p>Chicken seasoned with fragrant Jueyun chili.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Matsutake_Meat_Rolls.webp" alt="Matsutake Meat Rolls"><h4>Matsutake Meat Rolls</h4><p>Juicy meat wrapped around fragrant matsutake mushrooms.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Noodles_with_Mountain_Delicacies.webp" alt="Noodles with Mountain Delicacies"><h4>Noodles with Mountain Delicacies</h4><p>Noodles topped with mushrooms and mountain vegetables.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Oncidium_Tofu.webp" alt="Oncidium Tofu"><h4>Oncidium Tofu</h4><p>Delicately arranged tofu with a flower-like presentation.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Right_at_Home.webp" alt="Right at Home"><h4>Right at Home</h4><p>A comforting homestyle dish with a warm, savory flavor.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Squirrel_Fish.webp" alt="Squirrel Fish"><h4>Squirrel Fish</h4><p>Crisp fish served with a sweet and tangy sauce.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Stir-Fried_Filet.webp" alt="Stir-Fried Filet"><h4>Stir-Fried Filet</h4><p>Thin slices of meat quickly stir-fried with seasonings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Stir-Fried_Fish_Noodles.webp" alt="Stir-Fried Fish Noodles"><h4>Stir-Fried Fish Noodles</h4><p>Rice noodles stir-fried with fish and savory seasonings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Stir-Fried_Shrimp.webp" alt="Stir-Fried Shrimp"><h4>Stir-Fried Shrimp</h4><p>Tender shrimp quickly stir-fried until fragrant.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Stuffed_Tofu_with_Minced_Meat.webp" alt="Stuffed Tofu with Minced Meat"><h4>Stuffed Tofu with Minced Meat</h4><p>Soft tofu stuffed with seasoned minced meat.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Tea-Smoked_Squab.webp" alt="Tea-Smoked Squab"><h4>Tea-Smoked Squab</h4><p>Tender squab infused with fragrant tea smoke.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_The_Palace_Jewels.webp" alt="The Palace Jewels"><h4>The Palace Jewels</h4><p>An elegantly arranged dish inspired by palace cuisine.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Tianshu_Meat.webp" alt="Tianshu Meat"><h4>Tianshu Meat</h4><p>Rich, tender pork braised with fragrant seasonings.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Trembling_Strings_and_Rushing_Reeds.webp" alt="Trembling Strings and Rushing Reeds"><h4>Trembling Strings and Rushing Reeds</h4><p>A finely presented dish with delicate, intricate textures.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Triple-Layered_Consomme.webp" alt="Triple-Layered Consommé"><h4>Triple-Layered Consommé</h4><p>A clear, rich broth with carefully layered ingredients.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Universal_Peace.webp" alt="Universal Peace"><h4>Universal Peace</h4><p>Colorful rice topped with sweet fruit and nuts.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Vegetarian_Abalone.webp" alt="Vegetarian Abalone"><h4>Vegetarian Abalone</h4><p>Mushrooms prepared to resemble tender abalone.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Meals/Item_Zhongyuan_Chop_Suey.webp" alt="Zhongyuan Chop Suey"><h4>Zhongyuan Chop Suey</h4><p>A savory assortment of seasoned meat and other ingredients.</p></article>
+          </div>
+          <h4 class="all-heading">Soups</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Soups/Item_Bamboo_Shoot_Soup.webp" alt="Bamboo Shoot Soup"><h4>Bamboo Shoot Soup</h4><p>A comforting broth with bamboo shoots and tender meat.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Soups/Item_Black-Back_Perch_Stew.webp" alt="Black-Back Perch Stew"><h4>Black-Back Perch Stew</h4><p>Fish simmered in a spicy, flavorful broth.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Soups/Item_Jewelry_Soup.webp" alt="Jewelry Soup"><h4>Jewelry Soup</h4><p>A light soup with tofu and colorful vegetables.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Soups/Item_Lotus_Seed_and_Bird_Egg_Soup.webp" alt="Lotus Seed and Bird Egg Soup"><h4>Lotus Seed and Bird Egg Soup</h4><p>A gentle soup with lotus seeds and bird egg.</p></article>
+          </div>
+          <h4 class="all-heading">Desserts</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Desserts/Item_Almond_Tofu.webp" alt="Almond Tofu"><h4>Almond Tofu</h4><p>Silky almond-flavored pudding with a delicate sweetness.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Desserts/Item_Jade_Fruit_Soup.webp" alt="Jade Fruit Soup"><h4>Jade Fruit Soup</h4><p>A refreshing sweet soup featuring fruit.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Desserts/Item_Lucky_Snow_Delight.webp" alt="Lucky Snow Delight"><h4>Lucky Snow Delight</h4><p>A delicate snow-inspired sweet treat.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Desserts/Item_Qingxin_Flower_Cake.webp" alt="Qingxin Flower Cake"><h4>Qingxin Flower Cake</h4><p>A fragrant cake inspired by Qingxin flowers.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Desserts/Item_Rice_Pudding.webp" alt="Rice Pudding"><h4>Rice Pudding</h4><p>Soft, sweet rice pudding with a comforting texture.</p></article>
+          </div>
+          <h4 class="all-heading">Drinks</h4>
+          <div class="all-grid">
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Chenyu_Brew.webp" alt="Chenyu Brew"><h4>Chenyu Brew</h4><p>A fragrant brew inspired by the tea traditions of Chenyu Vale.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Fruits_of_the_Festival.webp" alt="Fruits of the Festival"><h4>Fruits of the Festival</h4><p>A festive fruit drink with a refreshing sweetness.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Fruity_Duet.webp" alt="Fruity Duet"><h4>Fruity Duet</h4><p>A refreshing blend of two fruity flavors.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Fruity_Smoothie.webp" alt="Fruity Smoothie"><h4>Fruity Smoothie</h4><p>A smooth, chilled blend of fruit.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Minty_Fruit_Tea.webp" alt="Minty Fruit Tea"><h4>Minty Fruit Tea</h4><p>A refreshing fruit tea accented with mint.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Pops_Teas.webp" alt="Pop&#x27;s Teas"><h4>Pop&#x27;s Teas</h4><p>A comforting tea drink inspired by traditional tea blends.</p></article>
+            <article class="all-item"><img loading="lazy" src="images/menu/Drinks/Item_Sunset_Berry_Tea.webp" alt="Sunset Berry Tea"><h4>Sunset Berry Tea</h4><p>A sweet and tangy tea with berry flavors.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section class="screen events" id="events">
+
+      <div class="section-head">
+        <p class="section-label">Gather &amp; Bloom</p>
+        <h2 class="script">Events</h2>
+        <p class="section-sub">Come for the coffee, stay for the company.</p>
+      </div>
+
+      <!-- Dates are placeholders. Edit freely. -->
+      <div class="event-cards">
+        <article class="event card-glass">
+          <div class="date"><span class="mo">Dec</span><span class="dy">20</span></div>
+          <h3>Lantern Rite Evening</h3>
+          <p>An evening of paper lanterns, Liyue-inspired tasting plates, and warm tea by the pond.</p>
+          <span class="meta">6:00 PM &middot; All welcome</span>
+        </article>
+        <article class="event card-glass">
+          <div class="date"><span class="mo">Jan</span><span class="dy">10</span></div>
+          <h3>Latte Art Workshop</h3>
+          <p>Learn to pour a heart and a lotus with our baristas. Cup and coffee included.</p>
+          <span class="meta">2:00 PM &middot; Limited seats</span>
+        </article>
+        <article class="event card-glass">
+          <div class="date"><span class="mo">Jan</span><span class="dy">24</span></div>
+          <h3>Slow Sunday Book &amp; Brew</h3>
+          <p>Bring a book, grab a seat, and read quietly together over a cup of something warm.</p>
+          <span class="meta">10:00 AM &middot; Free entry</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="screen gallery" id="gallery">
+      <div class="section-head">
+        <p class="section-label">A Peek Inside</p>
+        <h2 class="script">Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="tile t-sky"><img src="images/stickers/lotus-pond.webp" alt="Lotus pond with blossoms and leaves"><figcaption>The lotus pond</figcaption></figure>
+        <figure class="tile t-peach"><img src="images/stickers/latte.webp" alt="Pink cup of latte with heart art"><figcaption>Morning pour</figcaption></figure>
+        <figure class="tile t-mint"><img src="images/stickers/matcha-donut.webp" alt="Matcha donut with strawberry"><figcaption>Matcha donut</figcaption></figure>
+        <figure class="tile t-blush"><img src="images/stickers/cat-mug.webp" alt="Cat-shaped foam coffee"><figcaption>Cat latte</figcaption></figure>
+        <figure class="tile t-cream"><img src="images/stickers/lotus-big.webp" alt="Water lily on lily pads"><figcaption>Lily pad</figcaption></figure>
+        <figure class="tile t-mint"><img src="images/stickers/croissant.webp" alt="Golden croissant"><figcaption>Fresh croissant</figcaption></figure>
+        <figure class="tile t-sky"><img src="images/stickers/dripper.webp" alt="Pour-over coffee dripper"><figcaption>Pour-over</figcaption></figure>
+        <figure class="tile t-peach"><img src="images/stickers/mango-rice.webp" alt="Mango sticky rice"><figcaption>Mango sticky rice</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="screen reviews" id="reviews">
+
+      <div class="section-head">
+        <p class="section-label">Kind Words</p>
+        <h2 class="script">Reviews</h2>
+        <p class="section-sub">Every cup is better with a story. Tell us about your visit.</p>
+      </div>
+
+      <!--
+        Add real customer reviews here by copying one <blockquote class="review"> block.
+        Replace the placeholder text with the customer's actual words and name.
+      -->
+      <div class="review-cards">
+        <blockquote class="review card-glass empty">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>Your review could bloom here.</p>
+          <footer>Be our first guest review</footer>
+        </blockquote>
+        <blockquote class="review card-glass empty">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>Tell us about your favorite cup, plate, or corner of the café.</p>
+          <footer>Share your moment</footer>
+        </blockquote>
+        <blockquote class="review card-glass empty">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>Reviews from our guests will be featured on this page.</p>
+          <footer>Coming soon</footer>
+        </blockquote>
+      </div>
+
+      <div class="review-cta">
+        <!-- Replace # with your real review links -->
+        <a class="btn" href="#">Review us on Google</a>
+        <a class="btn btn-outline" href="#">Review us on Facebook</a>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="screen find-us" id="find-us">
+
+      <div class="section-head">
+        <p class="section-label">Visit Us</p>
+        <h2 class="script">Find Us</h2>
+      </div>
+
+      <!-- Replace the [bracketed] placeholders with your real details -->
+      <div class="find-grid">
+        <div class="find-card card-glass">
+          <h3>Address</h3>
+          <p>[Street Address]<br>[City], [Province]<br>Philippines</p>
+          <a class="map-link" href="#">Open in Maps &rarr;</a>
+        </div>
+        <div class="find-card card-glass">
+          <h3>Opening Hours</h3>
+          <dl class="hours">
+            <div><dt>Mon – Fri</dt><dd>8:00 AM – 9:00 PM</dd></div>
+            <div><dt>Sat – Sun</dt><dd>9:00 AM – 10:00 PM</dd></div>
+          </dl>
+        </div>
+        <div class="find-card card-glass">
+          <h3>Say Hello</h3>
+          <p>[+63 900 000 0000]<br>[hello@neluma.cafe]<br>@[neluma.cafe]</p>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <p>&copy; NÉLUMA Cafe. All rights reserved.</p>
+      </footer>
+    </section>
+
+  </main>
+
+</body>
+</html>
